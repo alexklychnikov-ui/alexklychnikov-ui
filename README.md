@@ -1,58 +1,55 @@
 <h1 align="center">Александр Клычников</h1>
 <p align="center">
   <strong>Python / AI-разработчик · Telegram-боты · автоматизация</strong><br>
-  Иркутск · удалённо
+  <em>Backend / AI developer · RAG · ERP (Dynamics AX)</em><br>
+  Иркутск · remote
 </p>
 
 <p align="center">
-  <a href="https://portfolio.hayklyvibelexy.ru/">Портфолио</a> ·
+  <a href="https://portfolio.hayklyvibelexy.ru/">Portfolio</a> ·
+  <a href="https://alexklychnikov-ui.github.io">GitHub Pages</a> ·
   <a href="https://t.me/Alexandr_Kl">Telegram</a> ·
   <a href="mailto:alexandr_klychnikov@mail.ru">Email</a>
 </p>
 
 ---
 
-Разработчик с опытом **Microsoft Dynamics AX (X++)** и фокусом на **Python, AI и Telegram-боты**.  
-Собираю рабочие **MVP и автоматизации**: от бота с LLM и RAG до fullstack-приложений и деплоя на VPS/Docker.  
-Понимаю бизнес-логику заказчика и сдаю **продукт**, а не «просто код».
+**RU:** Разработчик с опытом **Microsoft Dynamics AX 2012 (X++)** и фокусом на **Python, LLM, RAG и Telegram-автоматизацию**. Собираю рабочие MVP: AI-поиск, боты, интеграции API, деплой на VPS/Docker.
 
-### Чем полезен
+**EN:** Backend / AI developer building practical software for automation, data workflows, AI-assisted search, and business processes.
 
-- MVP за короткий цикл — авторизация, интеграции, AI, деплой
-- Автоматизация — Telegram, Make/n8n, API, уведомления
-- AI под задачу — чат-боты, RAG-базы знаний, ассистенты
-- ERP-бэкграунд — статусы, документооборот, интеграции
+### Focus / Фокус
 
-### Стек
-
-`Python` · `FastAPI` · `aiogram` · `OpenAI API` · `RAG / LightRAG` · `PostgreSQL` · `Next.js` · `Docker` · `VPS`
+- Python backend · FastAPI · Flask
+- AI / LLM integrations · RAG / knowledge systems
+- Telegram bots · workflow automation
+- PostgreSQL · pgvector · SQLite · Prisma
+- Docker · Linux VPS · nginx · GitHub Actions
+- Microsoft Dynamics AX 2012 · X++
 
 ---
 
-## Проекты
+## Selected projects
 
-| Проект | Описание | Стек |
-|--------|----------|------|
-| [**LightRAG**](https://github.com/alexklychnikov-ui/LightRAG) | База знаний: ingest документов, hybrid-поиск, MCP для Cursor, Telegram Q&A | Python, PostgreSQL/pgvector, Docker, OpenAI |
-| [**MyPortfolio**](https://github.com/alexklychnikov-ui/MyPortfolio) | Fullstack-сайт RU/EN: обновление проектов из Telegram, анализ GitHub через OpenAI | Next.js, FastAPI, aiogram, Prisma, Docker |
-| [**PriceMonitoring**](https://github.com/alexklychnikov-ui/PriceMonitoring) | Мониторинг цен конкурентов, алерты в Telegram, AI-рекомендации | FastAPI, Celery, PostgreSQL, React, Grafana |
-| [**TGRecordsOfExpenses**](https://github.com/alexklychnikov-ui/TGRecordsOfExpenses) | Учёт расходов: распознавание чеков с фото, отчёты, Excel, AI-советы | Python, aiogram, OpenAI GPT-4o mini, SQLite |
-| [**DynamicsAX**](https://github.com/alexklychnikov-ui/DynamicsAX) | Ассистент для AX 2012: индекс X++, рефакторинг, сборка XPO | Python, OpenAI API, X++, MCP |
-| [**tgDialog-Memory**](https://github.com/alexklychnikov-ui/tgDialog-Memory) | Telegram-бот с долговременной памятью в Pinecone | Python, aiogram, OpenAI |
+| Project | Description |
+|---------|-------------|
+| [**LightRAG**](https://github.com/alexklychnikov-ui/LightRAG) | End-to-end Graph RAG: ingestion, hybrid retrieval, QA, Telegram, MCP for Cursor, VPS |
+| [**MyPortfolio**](https://github.com/alexklychnikov-ui/MyPortfolio) | Full-stack portfolio RU/EN: Next.js, FastAPI, aiogram, GitHub→OpenAI→DB→JSON |
+| [**PriceMonitoring**](https://github.com/alexklychnikov-ui/PriceMonitoring) | Price monitoring, Telegram alerts, AI analytics, Grafana, Docker |
+| [**TGRecordsOfExpenses**](https://github.com/alexklychnikov-ui/TGRecordsOfExpenses) | Expense bot: receipt OCR, categories, Excel export, AI tips |
+| [**DynamicsAX**](https://github.com/alexklychnikov-ui/DynamicsAX) | AI assistant for AX 2012 / X++: index, XPO/AOT, MCP in IDE |
+| [**tgDialog-Memory**](https://github.com/alexklychnikov-ui/tgDialog-Memory) | Telegram bot with long-term dialog memory (Pinecone) |
 
 ---
 
-## Опыт
+## Tech stack
 
-**Microsoft Dynamics AX 2012** · X++, ERP, интеграции  
-Лояльность, CRM, сквозные интеграции (GTIN / Infor), бизнес-критичные доработки.
-
-**Сертификаты:** Dynamics AX 2012 Dev III & IV · Zerocoder University (Вайбкодер)
+`Python` `FastAPI` `Flask` `aiogram` `OpenAI API` `LangChain` `LightRAG` `Next.js` `PostgreSQL` `pgvector` `SQLite` `Prisma` `Docker` `nginx` `Make` `n8n` `Dynamics AX` `X++`
 
 ---
 
 <p align="center">
   <img src="https://img.shields.io/badge/Telegram-@Alexandr_Kl-26A5E4?style=flat&logo=telegram&logoColor=white" alt="Telegram">
-  <img src="https://img.shields.io/badge/Email-alexandr_klychnikov@mail.ru-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email">
-  <img src="https://img.shields.io/badge/Portfolio-portfolio.hayklyvibelexy.ru-6366F1?style=flat" alt="Portfolio">
+  <img src="https://img.shields.io/badge/Portfolio-hayklyvibelexy.ru-6366F1?style=flat" alt="Portfolio">
+  <img src="https://img.shields.io/badge/Pages-alexklychnikov--ui.github.io-181717?style=flat&logo=github" alt="Pages">
 </p>
