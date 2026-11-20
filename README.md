@@ -33,14 +33,12 @@
 
 | Project | Description |
 |---------|-------------|
-| [**LightRAG**](https://github.com/alexklychnikov-ui/LightRAG) | End-to-end Graph RAG: ingestion, hybrid retrieval, QA, Telegram, MCP for Cursor, VPS |
-| [**MyPortfolio**](https://github.com/alexklychnikov-ui/MyPortfolio) | Full-stack portfolio RU/EN: Next.js, FastAPI, aiogram, GitHub→OpenAI→DB→JSON |
-| [**PriceMonitoring**](https://github.com/alexklychnikov-ui/PriceMonitoring) | Price monitoring, Telegram alerts, AI analytics, Grafana, Docker |
-| [**TGRecordsOfExpenses**](https://github.com/alexklychnikov-ui/TGRecordsOfExpenses) | Expense bot: receipt OCR, categories, Excel export, AI tips |
-| [**DynamicsAX**](https://github.com/alexklychnikov-ui/DynamicsAX) | AI assistant for AX 2012 / X++: index, XPO/AOT, MCP in IDE |
-| [**tgDialog-Memory**](https://github.com/alexklychnikov-ui/tgDialog-Memory) | Telegram bot with long-term dialog memory (Pinecone) |
-
----
+| [**ContentForge**](https://github.com/alexklychnikov-ui/ContentForge) | AI content calendar and autopost: Telegram, WordPress, Gmail |
+| [**FullCRM**](https://github.com/alexklychnikov-ui/FullCRM) | Modular AI CRM: core plus modules for deals and contacts |
+| [**MyPortfolio**](https://github.com/alexklychnikov-ui/MyPortfolio) | Portfolio RU/EN. Case cards refreshed from Telegram via GitHub analysis |
+| [**LightRAG**](https://github.com/alexklychnikov-ui/LightRAG) | Knowledge base: ingest, hybrid search, Telegram Q&A, Cursor MCP, VPS |
+| [**AI-PredictiveSalesAnalytics**](https://github.com/alexklychnikov-ui/AI-PredictiveSalesAnalytics) | Sales history to a checked forecast and what-if scenarios. OpenAI optional |
+| [**PersonalAICoach**](https://github.com/alexklychnikov-ui/PersonalAICoach) | One career track: plan, skill-gap (hh/Kwork), coaching, mock interview, Telegram |
 
 ## Tech stack
 
